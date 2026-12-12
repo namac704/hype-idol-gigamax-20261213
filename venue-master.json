@@ -1,0 +1,26 @@
+{
+  "version": "HYPE-V001",
+  "checked": "2026-12-11",
+  "venues": [
+    {
+      "id": "yoyogi-outdoor",
+      "name": "野外ステージ",
+      "address": "東京都渋谷区神南二丁目",
+      "building": "代々木公園 野外ステージ",
+      "source": "https://www.tokyo-park.or.jp/park/yoyogi/facility/index.html",
+      "map_status": "area_only",
+      "caution": "地図は施設名と所在地による検索・徒歩経路です。到着地点・入口は未検証。",
+      "address_source": "https://www.tokyo-park.or.jp/park/yoyogi/index.html"
+    },
+    {
+      "id": "yoyogi-special",
+      "name": "特設ステージ",
+      "address": "東京都渋谷区神南二丁目",
+      "building": "代々木公園 イベント広場",
+      "source": "https://ticketdive.com/event/HYPE_GIGAMAX_1213",
+      "map_status": "area_only",
+      "caution": "イベント広場までの案内です。公式エリアマップ公開済み。地図の到着地点・入口は現地未確認。",
+      "address_source": "https://www.tokyo-park.or.jp/park/yoyogi/index.html"
+    }
+  ]
+}
